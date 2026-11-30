@@ -1,37 +1,46 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Ines%20Mehenni&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Data%20Science%20Student&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Ines%20Mehenni&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Data%20Scientist%20%C2%B7%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://github.com/MehenniInes">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+web+apps+with+Java+%26+React;Master+1+Data+Science+%F0%9F%93%8A;Founder+of+a+tutoring+center+%F0%9F%8E%93;Trilingual%3A+Arabic+%C2%B7+French+%C2%B7+English" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Master+1+Data+Science+student;Machine+learning+%26+data+analysis;Full-stack+developer+with+Java+and+React;Trilingual%3A+Arabic+%C2%B7+French+%C2%B7+English" alt="Typing intro" />
 </a>
 
 <br/>
 
-![Location](https://img.shields.io/badge/Algeria-🇩🇿-green?style=for-the-badge)
+![Location](https://img.shields.io/badge/Location-Algeria-green?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Data%20Science-purple?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Open%20to-Opportunities-blue?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Full--Stack%20%2B%20Data-purple?style=for-the-badge)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 Computer Science graduate (Université d'Alger 1), now in a **Master 1 Data Science**
-- 🏫 I run my own tutoring center and I'm building a **management app** for it
-- 🌱 Currently learning: machine learning, advanced databases, and system design
-- 🌍 I speak **Arabic, French and English**
+- Computer Science graduate (Université d'Alger 1), now in a **Master 1 Data Science**
+- My goal is to become a **data scientist**, building on a solid full-stack engineering background
+- I run my own tutoring center and I'm building a **management app** for it
+- Currently studying: machine learning, advanced databases, data preprocessing and forecasting
+- Languages: **Arabic, French, English**
 
 ---
 
-## 🛠️ Tech Stack
+## Skills
 
 <div align="center">
 
+**Data Science and Machine Learning**
+
+<img src="https://skillicons.dev/icons?i=py,pandas,numpy,sklearn,pytorch,tensorflow,jupyter&perline=8" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql&perline=8" />
+
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,nodejs&perline=8" />
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs&perline=8" />
 
 **Frontend**
 
@@ -39,24 +48,35 @@
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vercel,postman,vscode,idea&perline=8" />
+<img src="https://skillicons.dev/icons?i=git,github,vercel,docker,linux,postman,vscode,idea&perline=8" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## Data Science and Academic Projects
+
+| Project | What I did | Topics |
+|---|---|---|
+| **PM2.5 Air Quality Forecasting** | Group mini project on a Kaggle Mediterranean air-quality dataset. I worked on part of the analysis and the presentation. | Time series, forecasting |
+| **Telecom Churn Prediction** | Machine learning practical work: data preprocessing, handling class imbalance, and a written report. | Preprocessing, classification |
+| **Advanced Databases** | Coursework on relational algebra, normalization, transactions and advanced SQL. | SQL, database theory |
+| **Fleet Management System** | End-of-studies project (PFE). | Full-stack, databases |
+
+---
+
+## Software Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💌 <a href="https://github.com/MehenniInes/Lemmah">Lemmah</a></h3>
+      <h3><a href="https://github.com/MehenniInes/Lemmah">Lemmah</a></h3>
       Digital wedding invitation platform with customizable templates.<br/><br/>
       <img src="https://img.shields.io/badge/Next.js-black?logo=nextdotjs" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>🗣️ <a href="https://github.com/MehenniInes/myna-lingo">Myna Lingo</a></h3>
+      <h3><a href="https://github.com/MehenniInes/myna-lingo">Myna Lingo</a></h3>
       Language-learning platform with live lessons and recorded courses.<br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
       <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" />
@@ -64,12 +84,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏫 <a href="https://github.com/MehenniInes/school-management-front">School Management</a></h3>
+      <h3><a href="https://github.com/MehenniInes/school-management-front">School Management</a></h3>
       Front end for managing students, classes and schedules.<br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/MehenniInes/bookstore">Bookstore</a></h3>
+      <h3><a href="https://github.com/MehenniInes/bookstore">Bookstore</a></h3>
       Bookstore application built with Java.<br/><br/>
       <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" />
     </td>
@@ -78,7 +98,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -89,7 +109,7 @@
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 <div align="center">
 
