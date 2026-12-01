@@ -8,9 +8,9 @@
  
 <br/><br/>
  
-[![Portfolio](https://img.shields.io/badge/Portfolio-View%20my%20work-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR-PORTFOLIO-URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20my%20work-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ines-portfolio-tan.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINK)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mehenni1911391@gmail.com)
  
 ![Location](https://img.shields.io/badge/Location-Algeria-green?style=flat-square)
 ![Status](https://img.shields.io/badge/Open%20to-Opportunities-blue?style=flat-square)
